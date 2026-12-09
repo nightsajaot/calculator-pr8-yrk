@@ -1,9 +1,10 @@
-"""Расчёт гипотенузы прямоугольного треугольника."""
+"""Калькулятор для прямоугольного треугольника."""
 
 from math import hypot
 
 
 def get_hypotenuse(a: float, b: float) -> float:
+    # math.hypot вычисляет длину гипотенузы.
     return hypot(a, b)
 
 def get_area(a: float, b: float) -> float:
