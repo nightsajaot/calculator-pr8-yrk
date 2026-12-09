@@ -1,4 +1,4 @@
-"""Калькулятор для прямоугольного треугольника."""
+"""Калькулятор гипотенузы и площади по двум катетам."""
 
 from math import hypot
 
@@ -8,6 +8,7 @@ def get_hypotenuse(a: float, b: float) -> float:
     return hypot(a, b)
 
 def get_area(a: float, b: float) -> float:
+    # Катеты задают основание и высоту.
     return a * b / 2
 
 if __name__ == "__main__":
