@@ -7,7 +7,7 @@ def get_hypotenuse(a: float, b: float) -> float:
     return hypot(a, b)
 
 def get_area(a: float, b: float) -> float:
-    return a * b
+    return a * b / 2
 
 if __name__ == "__main__":
     a = float(input("Катет a: "))
